@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f3f4f6;
+        }
+
+        .maincontainer {
+            background-color: rgb(246, 253, 254);
+            padding: 30px;
+            margin: auto;
+            max-width: 380px;
+            height: auto;
+            border: 1px solid #e5e7eb;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(14, 1, 44, 0.08);
+        }
+
+        .nav {
+            display: flex;
+            margin-bottom: 15px;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+        }
+
+        /* .nav img {
+            height: 10%;
+            width: 10%;
+
+        } */
+
+        .nav h1 {
+            background: linear-gradient(to right, rgba(209, 4, 196, 0.729)40%, rgb(153, 98, 231)60%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .footer {
+            display: flex;
+            gap: 15px;
+
+        }
+
+        .e {
+            flex: 1;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+        }
+        .e i{
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="maincontainer">
+        <div style="margin: 2px;">
+            <div class="nav">
+                <!-- <img src="https://files.123freevectors.com/wp-content/original/206881-abstract-liquid-colorful-poster-background-vector-image.jpg"
+                    alt="icon" /> -->
+                    <!-- <i class="fa-brands fa-square-pied-piper fa-rotate-90" style="color: rgb(142, 54, 184);"></i> -->
+                     <i class="fa-brands fa-square-pied-piper fa-rotate-90 fa-2xl" style="color: rgb(142, 54, 184);"></i>
+                <h1>Fancy Card</h1>
+            </div>
+            <div class="matter">
+                <h5 style="color: rgb(77, 77, 77); margin: 15px;">An elegant card with gradients,icons,and beautiful styling.</h5>
+            </div>
+            <div class="footer">
+                <div class="e" style="border: 2px solid black ;">
+                    <i class="fa-regular fa-star fa-xl" style="color: rgb(167, 97, 242);"></i>
+                    <p>Premium</p>
+                </div>
+                <div class="e" style="border: 2px solid black ;">
+                    <i class="fa-solid fa-bolt fa-xl" style="color: rgb(44, 31, 187);"></i>
+                    <p>Fast</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

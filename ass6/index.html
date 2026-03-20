@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="./Styles/main.css">
+</head>
+
+<body>
+    <div class="mainContainer">
+
+        <div class="formBox">
+            <div class="leftBarContainer">
+                <div class="leftBar">
+                    <div class="step active">
+                        <div class="circle">1</div>
+                        <div class="stepInfo">
+                            <p class="smallHeading">STEP 1</p>
+                            <p class="mainHeading">Your Info</p>
+                        </div>
+                    </div>
+
+                    <div class="step ">
+                        <div class="circle">2</div>
+                        <div class="stepInfo">
+                            <p class="smallHeading">STEP 2</p>
+                            <p class="mainHeading">Education Details</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="circle">3</div>
+                        <div class="stepInfo">
+                            <p class="smallHeading">STEP 3</p>
+                            <p class="mainHeading">Experience</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="circle">4</div>
+                        <div class="stepInfo">
+                            <p class="smallHeading">STEP 4</p>
+                            <p class="mainHeading">Preview</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="rightContainer">
+
+                <div class="formStep active">
+                    <h2>Personal Info</h2>
+                    <div class="formContent">
+                        <label>Name</label>
+                        <input type="text" placeholder="Enter Full Name" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter email" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Date of Birth</label>
+                        <input type="date" min="1900-01-01" max="2026-12-31" required>
+                    </div>
+                    <div class="formContent">
+                        <label>Image</label>
+                        <input type="file" accept="image/*" id="imgInput" required>
+                    </div>
+                    <div class="formContent">
+                        <label>Gender</label>
+                        <select>
+                            <option value="">--Select Gender--</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+
+                    </div>
+
+                    <div class="btnContainer">
+                        <button class="prevBtn">Previous</button>
+                        <button class="nextBtn">Next</button>
+                    </div>
+                </div>
+
+
+                <div class="formStep ">
+                    <h2>Education</h2>
+
+                    <div class="formContent">
+                        <label>College / Institute</label>
+                        <input type="text" placeholder="Enter institute name" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Degree</label>
+                        <input type="text" placeholder="Enter degree" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Field</label>
+                        <input type="text" placeholder="CSE, ECE..." required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Start Date</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>End Date</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Percentage</label>
+                        <input type="number" min="0" max="100" placeholder="Enter percentage" required>
+                    </div>
+                    <div class="btnContainer">
+                        <button class="prevBtn">Previous</button>
+                        <button class="nextBtn">Next</button>
+                    </div>
+
+                </div>
+
+                <div class="formStep">
+                    <h2>Experience</h2>
+
+                    <div class="formContent">
+                        <label>Company Name</label>
+                        <input type="text" placeholder="Enter company name" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Role</label>
+                        <input type="text" placeholder="Enter job role" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Start Date</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>End Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="skillStrore"><span id="selectedSkills"></span></div>
+                    <div class="formContent">
+                        <label>Skills</label>
+                        <input type="text" id="skills" required>
+                    </div>
+
+                    <div class="formContent">
+                        <label>Description</label>
+                        <textarea rows="3" placeholder="Describe your work"></textarea>
+                    </div>
+                    <div class="btnContainer">
+                        <button class="prevBtn">Previous</button>
+                        <button class="nextBtn">Next</button>
+                    </div>
+                </div>
+
+                <div class="formStep">
+                    <h2>Preview</h2>
+
+                    <div class="resumePreview">
+
+                        <div class="resumeHeader">
+                            <div class="headerLeft">
+                                <h1 id="previewName"></h1>
+                                <p><strong>Email:</strong> <span id="previewEmail"></span></p>
+                                <p><strong>Phone:</strong> <span id="previewPhone"></span></p>
+                            </div>
+
+                            <div class="headerRight">
+                                <img id="previewImg" src="" alt="Profile Image">
+                            </div>
+                        </div>
+                        <div class="section">
+                            <h2>Personal Details</h2>
+                            <p><strong>Gender:</strong> <span id="previewGender"></span></p>
+                            <p><strong>Date of Birth:</strong> <span id="previewDOB"></span></p>
+                        </div>
+
+                        <div class="section">
+                            <h2>Education</h2>
+                            <p><strong>College:</strong> <span id="previewCollege"></span></p>
+                            <p><strong>Degree:</strong> <span id="previewDegree"></span></p>
+                            <p><strong>Field:</strong> <span id="previewField"></span></p>
+                            <p><strong>Duration:</strong>
+                                <span id="previewEduStart"></span> -
+                                <span id="previewEduEnd"></span>
+                            </p>
+                            <p><strong>Percentage:</strong> <span id="previewPercentage"></span></p>
+                        </div>
+
+                        <div class="section">
+                            <h2>Experience</h2>
+                            <p><strong>Company:</strong> <span id="previewCompany"></span></p>
+                            <p><strong>Role:</strong> <span id="previewRole"></span></p>
+                            <p><strong>Duration:</strong>
+                                <span id="previewExpStart"></span> -
+                                <span id="previewExpEnd"></span>
+                            </p>
+                        </div>
+
+                        <div class="section">
+                            <h2>Skills</h2>
+                            <p id="previewSkills"></p>
+                        </div>
+
+                        <div class="section">
+                            <h2>Work Description</h2>
+                            <p id="previewDesc"></p>
+                        </div>
+
+                    </div>
+
+                    <div class="btnContainer">
+                        <button class="prevBtn">Previous</button>
+                        <button class="subBtn">Submit</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <script src="./Scripts/main.js"></script>
+</body>
+
+</html>

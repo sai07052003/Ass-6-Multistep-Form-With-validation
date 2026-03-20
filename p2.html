@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <select  id="skills" required>
+                                <option value="">--Select Skill--</option>
+                                <option value="java">Java</option>
+                                <option value="Python">Python</option>
+                                <option value="Mysql">MySQL</option>
+                                <option value="Machine Learning">Machine Learning</option>
+                                <option value="Artifical Intelligence">Artifical Inteligence</option>
+                                <option value="Data Base">Data Base</option>
+                                <option value="HTML/CSS">HTML/CSS</option>
+                                <option value="Javascript">JavaScript</option>
+                                <option value="React">React</option>
+                        </select>
+    <script>
+        let age = 20;
+        let Name = "harshith";
+        localStorage.setItem("key", age);
+        let data={name:"sai",age:23}
+       
+        localStorage.setItem("Info",JSON.stringify(data));
+
+        // localStorage.removeItem("Info");
+        // localStorage.clear();
+        let value=localStorage.key(0)
+        console.log(value);
+        document.cookie="name:Harshithsai ,age:34";
+        document.cookie="name=sai;  max-age=60" ;
+
+
+    </script>
+</body>
+
+</html>
